@@ -1,0 +1,22 @@
+{
+  "name": "reproof-stack",
+  "displayName": "Reproof Stack",
+  "version": "1.0.0",
+  "description": "Decision discipline for expensive proof work: never cut a proof that is needed, never build the same proof twice.",
+  "author": {
+    "name": "hrrym",
+    "url": "https://github.com/hrrym"
+  },
+  "homepage": "https://github.com/hrrym/reproof-stack",
+  "repository": "https://github.com/hrrym/reproof-stack",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "verification",
+    "testing",
+    "audit",
+    "evidence",
+    "reproof",
+    "github-copilot"
+  ]
+}

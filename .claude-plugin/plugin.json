@@ -1,0 +1,25 @@
+{
+  "name": "reproof-stack",
+  "displayName": "Reproof Stack",
+  "version": "1.0.0",
+  "description": "Decision discipline for expensive proof work. Identifies what is actually dirty, whether fresh execution is required, whether existing evidence is technically eligible for reuse without weakening proof strength, and whether a proposed proof requirement is as broad and strong as its goal needs.",
+  "author": {
+    "name": "hrrym",
+    "url": "https://github.com/hrrym"
+  },
+  "homepage": "https://github.com/hrrym/reproof-stack",
+  "repository": "https://github.com/hrrym/reproof-stack",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "verification",
+    "testing",
+    "audit",
+    "evidence",
+    "reproof",
+    "workflow",
+    "claude-code",
+    "codex",
+    "antigravity"
+  ]
+}

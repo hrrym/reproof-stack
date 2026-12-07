@@ -1,0 +1,39 @@
+{
+  "name": "reproof-stack",
+  "version": "1.0.0",
+  "description": "Decision discipline for expensive proof work. Identifies what is actually dirty, whether fresh execution is required, and whether existing evidence can be reused without weakening proof strength.",
+  "author": {
+    "name": "hrrym",
+    "url": "https://github.com/hrrym"
+  },
+  "homepage": "https://github.com/hrrym/reproof-stack",
+  "repository": "https://github.com/hrrym/reproof-stack",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "verification",
+    "testing",
+    "audit",
+    "evidence",
+    "reproof",
+    "workflow",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Reproof Stack",
+    "shortDescription": "Never cut a proof that is needed. Never build the same proof twice.",
+    "longDescription": "Decision discipline for expensive tests, validations, acceptance runs, audits, and re-proofs. Separates technical reuse eligibility from contractual authority, distinguishes computation reuse, evidence reuse, execution provenance, and result ingestion, and provides a design-time check before expensive proof requirements become binding.",
+    "developerName": "hrrym",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Run a reproof-stack analysis before kicking off this full re-verification.",
+      "Evaluate this new proof requirement with reproof-stack before making it binding."
+    ],
+    "websiteURL": "https://github.com/hrrym/reproof-stack"
+  }
+}
