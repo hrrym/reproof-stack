@@ -1,5 +1,7 @@
 # Reproof Stack
 
+[English](README.md) | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md)
+
 > Never cut a proof that is needed. Never build the same proof twice.
 
 **Reproof Stack** is an Agent Skill providing a decision discipline for expensive proof work—long-running tests, full validations, acceptance runs, independent audits, and re-proofs.
